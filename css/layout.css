@@ -25,6 +25,8 @@
   display: flex;
   align-items: center;
   gap: var(--space-4);
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .hero,
@@ -87,13 +89,53 @@
     #0b141b;
 }
 
-/* Full-width 3-column card grids (Proceso, Resultado) */
-.steps,
+/* Full-width card grids */
 .card-grid,
 .result-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.15rem;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.problem-grid,
+.solution-grid,
+.capability-grid,
+.lab-feature-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.problem-grid,
+.capability-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.solution-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.lab-preview,
+.process-intro,
+.cloud-panel {
+  display: grid;
+  align-items: start;
+  gap: var(--space-6);
+}
+
+.lab-preview,
+.process-intro,
+.cloud-panel {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+}
+
+.lab-feature-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 /* Cards in right column stack vertically as one grouped block */
@@ -137,7 +179,13 @@
   .demo-layout,
   .steps,
   .card-grid,
-  .result-grid {
+  .result-grid,
+  .problem-grid,
+  .solution-grid,
+  .capability-grid,
+  .lab-preview,
+  .process-intro,
+  .cloud-panel {
     grid-template-columns: 1fr;
   }
 
@@ -146,14 +194,16 @@
   }
 
   .problem-list,
-  .solution-stack {
+  .solution-stack,
+  .lab-feature-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 600px) {
   .problem-list,
-  .solution-stack {
+  .solution-stack,
+  .lab-feature-grid {
     grid-template-columns: 1fr;
   }
 }

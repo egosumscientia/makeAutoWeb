@@ -1,33 +1,34 @@
 # makeAutoWeb
 
-Sitio estatico refactorizado en dos capas:
+Sitio estático de makeAutomatic enfocado en automatización, electrónica, firmware, software e integración de sistemas físicos.
 
-- `index.html`: landing comercial orientada a conversion.
-- `lab/`: demos tecnicas locales, aisladas y sin dependencias AWS.
+- `index.html`: landing comercial para explicar problemas de medición, monitoreo, retrofit, automatización e integración hardware/software.
+- `lab/`: demos, prototipos y exploraciones técnicas locales, aisladas y sin dependencias AWS.
 
 ## Estructura
 
 - `css/`: hojas modulares por capas (`tokens`, `base`, `layout`, `components`, `utilities`).
-- `js/core/`: comportamiento minimo compartido.
-- `js/components/`: inicializadores de paginas y demos.
-- `js/services/`: logica local de simulacion.
+- `js/core/`: comportamiento mínimo compartido.
+- `js/components/`: inicializadores de páginas y demos.
+- `js/services/`: lógica local de simulación.
 - `data/`: snapshots JSON de referencia para escenarios locales.
 
 ## Criterios del refactor
 
 - Sin `cloud-demo`.
 - Sin llamadas a AWS.
-- Sin carrusel ni demos incrustadas en el home.
+- Home orientado a sistemas físicos, con Cloud como capacidad secundaria.
+- Lab presentado como evidencia técnica, no como casos comerciales.
 - Sin dependencias externas obligatorias para la interfaz.
 
 ## Uso
 
-Abre el proyecto con cualquier servidor estatico local y navega entre:
+Abre el proyecto con cualquier servidor estático local y navega entre:
 
 - `/index.html`
 - `/lab/index.html`
 
 ## Contacto
 
-- WhatsApp: `+57 323 334 4633`
+- WhatsApp: `+57 302 550 7916`
 - Email: `operaciones@makeautomatic.com`

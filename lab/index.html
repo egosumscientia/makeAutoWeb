@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Laboratorio local de demos makeAutomatic. Simulaciones tecnicas ejecutadas 100% en el navegador.">
+  <meta name="description" content="Laboratorio de demos, prototipos y exploraciones técnicas de makeAutomatic. Simulaciones locales ejecutadas en el navegador.">
   <meta name="theme-color" content="#0a0f14">
-  <title>makeAutomatic Lab</title>
-  <link rel="stylesheet" href="../css/styles.css?v=20260329c">
+  <title>Lab de prototipos técnicos | makeAutomatic</title>
+  <link rel="icon" href="../assets/images/makeAuto-logo.jpeg">
+  <link rel="stylesheet" href="../css/styles.css?v=20260909a">
 </head>
 <body data-page="lab">
   <a class="skip-link" href="#main">Ir al contenido</a>
@@ -22,8 +23,9 @@
       </button>
       <nav class="site-nav" id="site-nav" data-nav>
         <a href="../index.html">Home</a>
-        <a href="#demos">Demos</a>
-        <a href="https://wa.me/573233344633" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="#fisicos">Sistemas físicos</a>
+        <a href="#software">Software</a>
+        <a href="https://wa.me/573025507916" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </nav>
     </div>
   </header>
@@ -32,42 +34,57 @@
     <section class="lab-hero">
       <div class="container">
         <p class="eyebrow">makeAutomatic Lab</p>
-        <h1>Demos locales para explorar</h1>
-        <p class="lead">Cada demo corre en el navegador, sin backend ni dependencias cloud.</p>
+        <h1>Prototipos y demos técnicas</h1>
+        <p class="lead">
+          El Lab reúne prototipos, demos y exploraciones técnicas construidas para experimentar con datos, señales, automatización y software. No representan implementaciones comerciales ni proyectos de clientes.
+        </p>
       </div>
     </section>
 
-    <section class="section" id="demos">
+    <section class="section" id="fisicos">
+      <div class="container section-heading">
+        <p class="eyebrow">INSTRUMENTACIÓN / SISTEMAS FÍSICOS</p>
+        <h2>Demos cercanas a señales, equipos y monitoreo</h2>
+      </div>
+      <div class="container card-grid card-grid--featured">
+        <a class="demo-card" href="smartenergy/index.html">
+          <span class="demo-card__tag">DEMO TÉCNICA</span>
+          <h2>SmartEnergy</h2>
+          <p>Voltaje, potencia, series temporales, conteo de fallas, anomalías y visualización local.</p>
+        </a>
+        <a class="demo-card" href="audiosense/index.html">
+          <span class="demo-card__tag">DEMO TÉCNICA</span>
+          <h2>AudioSense</h2>
+          <p>Patrones de audio industrial simulados, análisis local y clasificación de estado explicable.</p>
+        </a>
+        <a class="demo-card" href="inventory/index.html">
+          <span class="demo-card__tag">EXPLORACIÓN SOFTWARE</span>
+          <h2>InventoryAnalytics</h2>
+          <p>Visualización de datos operativos, categorías críticas y resumen de estado.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="software">
+      <div class="container section-heading">
+        <p class="eyebrow">EXPLORACIONES DE SOFTWARE</p>
+        <h2>Demos locales complementarias</h2>
+      </div>
       <div class="container card-grid">
         <a class="demo-card" href="foodsales/index.html">
-          <span class="demo-card__tag">Asistente</span>
+          <span class="demo-card__tag">DEMO LOCAL</span>
           <h2>FoodSales</h2>
-          <p>Asistente comercial local con catalogo y simulacion de orden.</p>
+          <p>Asistente comercial local con catálogo y simulación de orden.</p>
         </a>
         <a class="demo-card" href="tastebuddy/index.html">
-          <span class="demo-card__tag">Visual</span>
+          <span class="demo-card__tag">EXPERIMENTO</span>
           <h2>TasteBuddy</h2>
           <p>Radar interactivo para ajustar perfiles de sabor desde lenguaje natural.</p>
         </a>
-        <a class="demo-card" href="smartenergy/index.html">
-          <span class="demo-card__tag">Energia</span>
-          <h2>SmartEnergy</h2>
-          <p>Series locales de voltaje, potencia y anomalias con actualizacion manual.</p>
-        </a>
         <a class="demo-card" href="ecopredict/index.html">
-          <span class="demo-card__tag">Forecast</span>
+          <span class="demo-card__tag">DEMO LOCAL</span>
           <h2>EcoPredict</h2>
-          <p>Prediccion ambiental simulada con escenarios locales predefinidos.</p>
-        </a>
-        <a class="demo-card" href="audiosense/index.html">
-          <span class="demo-card__tag">Audio</span>
-          <h2>AudioSense</h2>
-          <p>Analisis local de patrones de audio industrial con estados explicables.</p>
-        </a>
-        <a class="demo-card" href="inventory/index.html">
-          <span class="demo-card__tag">Ops</span>
-          <h2>InventoryAnalytics</h2>
-          <p>Inventario local con resumen, categorias criticas y valor estimado.</p>
+          <p>Predicción ambiental simulada con escenarios locales predefinidos.</p>
         </a>
       </div>
     </section>
@@ -75,7 +92,7 @@
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <p class="site-footer__copy">El Lab es una capa tecnica separada de la pagina comercial.</p>
+      <p class="site-footer__copy">Demos locales para explorar criterios técnicos de integración, datos y automatización.</p>
       <p class="site-footer__meta">&copy; <span data-current-year></span> makeAutomatic</p>
     </div>
   </footer>
