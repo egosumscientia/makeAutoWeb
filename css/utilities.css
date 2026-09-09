@@ -4,8 +4,9 @@
   top: -3rem;
   z-index: 30;
   padding: 0.75rem 1rem;
-  background: var(--color-text);
-  color: var(--color-light);
+  background: var(--color-surface-strong);
+  color: var(--color-primary);
+  border: 1px solid var(--color-border);
   border-radius: 999px;
 }
 
