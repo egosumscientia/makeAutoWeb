@@ -128,14 +128,19 @@
   gap: var(--space-6);
 }
 
-.lab-preview,
 .process-intro,
 .cloud-panel {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
 }
 
+.lab-preview {
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.7fr);
+  gap: clamp(1.5rem, 3vw, var(--space-8));
+}
+
 .lab-feature-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(160px, 1fr));
+  align-items: stretch;
 }
 
 /* Cards in right column stack vertically as one grouped block */
@@ -196,7 +201,7 @@
   .problem-list,
   .solution-stack,
   .lab-feature-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
   }
 }
 
