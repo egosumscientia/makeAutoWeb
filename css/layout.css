@@ -51,7 +51,6 @@
   align-items: start;
 }
 
-/* Unified 2-column system — same logic for Hero, Problema, Solución */
 .hero__grid,
 .section__grid,
 .proof-grid {
@@ -59,18 +58,8 @@
   gap: var(--space-6);
 }
 
-#problema .section__grid,
-#solucion .section__grid {
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
-
 .section {
   padding: var(--space-7) 0;
-}
-
-#problema.section {
-  padding-top: 1rem;
 }
 
 .section--alt {
@@ -111,9 +100,12 @@
   gap: 1rem;
 }
 
-.problem-grid,
 .capability-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.problem-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .solution-grid {
