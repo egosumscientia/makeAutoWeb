@@ -1,36 +1,28 @@
 # makeAutoWeb
 
-Sitio estático de makeAutomatic: landing comercial y laboratorio de demos locales.
-
-- `index.html`: landing de tecnología propia, robótica industrial DONSIN, empresa y contacto.
-- `lab/`: demos, prototipos y exploraciones técnicas locales, aisladas y sin dependencias AWS.
+Sitio estático comercial de makeAutomatic: tecnología propia para la industria y robótica industrial DONSIN.
 
 ## Estructura
 
+- `index.html`: landing comercial con inicio, tecnología propia, robótica industrial, nosotros y contacto.
 - `css/landing/`: capas modulares de la landing (`tokens`, `base`, `layout`, `components`, `utilities`).
 - `css/landing.css`: importa las capas de la landing.
-- `css/styles.css` y sus capas: estilos compartidos por el laboratorio.
-- `js/core/`: comportamiento mínimo compartido (navegación y año).
-- `js/components/`: inicializadores de páginas y demos.
-- `js/services/`: lógica local de simulación.
-- `data/`: snapshots JSON de referencia para escenarios locales.
-- `assets/pdf/` y `assets/images/`: recursos comerciales locales.
+- `js/core/site.js`: navegación compartida y año del pie de página.
+- `assets/pdf/`: fichas de producto, portafolio y catálogo DONSIN servidos localmente.
+- `assets/images/`: logotipo y recursos gráficos.
+- `CNAME`: configuración del dominio `makeautomatic.com`.
 
 ## Criterios
 
-- Sin `cloud-demo`.
-- Sin llamadas a AWS ni servicios cloud.
-- Home orientado a tecnología propia y robótica industrial.
-- Lab presentado como evidencia técnica, no como casos comerciales.
 - Sin frameworks ni dependencias externas obligatorias.
-- El laboratorio se mantiene separado de la página comercial.
+- Sin servicios cloud ni costes operativos adicionales.
+- Recursos comerciales servidos localmente.
 
 ## Uso
 
-Abre el proyecto con cualquier servidor estático local y navega entre:
+Abre el proyecto con cualquier servidor estático local:
 
 - `/index.html`
-- `/lab/index.html`
 
 ## Contacto
 

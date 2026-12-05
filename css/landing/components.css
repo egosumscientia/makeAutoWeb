@@ -625,27 +625,6 @@
   text-wrap: pretty;
 }
 
-.text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  margin-top: 1.5rem;
-  padding-bottom: 0.15rem;
-  border-bottom: 1px solid rgba(13, 102, 102, 0.3);
-  color: var(--color-petrol);
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
-.text-link::after {
-  content: "\2192";
-  transition: transform var(--transition);
-}
-
-.text-link:hover::after {
-  transform: translateX(3px);
-}
-
 .about__list {
   counter-reset: about-item;
   border-top: 1px solid var(--color-line);
