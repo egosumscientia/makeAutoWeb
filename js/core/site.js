@@ -2,6 +2,8 @@ const navToggle = document.querySelector("[data-nav-toggle]");
 const nav = document.querySelector("[data-nav]");
 
 if (navToggle && nav) {
+  const navBreakpoint = Number(navToggle.dataset.navBreakpoint) || 760;
+
   const closeNav = () => {
     navToggle.setAttribute("aria-expanded", "false");
     nav.classList.remove("is-open");
@@ -26,7 +28,7 @@ if (navToggle && nav) {
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 760) {
+    if (window.innerWidth > navBreakpoint) {
       closeNav();
     }
   });
