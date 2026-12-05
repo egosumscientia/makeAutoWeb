@@ -90,12 +90,12 @@ ol {
 
 ::selection {
   background: var(--color-petrol);
-  color: #ffffff;
+  color: var(--color-ink-strong);
 }
 
 section[id],
 article[id] {
-  scroll-margin-top: 92px;
+  scroll-margin-top: 84px;
 }
 
 @media (prefers-reduced-motion: reduce) {
