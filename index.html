@@ -26,9 +26,41 @@
   <meta name="twitter:image" content="https://makeautomatic.com/assets/images/makeAutomatic_v2.png">
   <meta name="twitter:image:alt" content="Logotipo de makeAutomatic">
 
-  <link rel="stylesheet" href="css/landing.css?v=20261205b">
+  <link rel="stylesheet" href="css/landing.css?v=20261205c">
 </head>
 <body>
+  <svg class="icon-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="icon-factorytwin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 20V9l4.5 2.5V9l4.5 2.5V9l4.5 2.5V5h3v15"/>
+      <path d="M3 20h18"/>
+      <path d="M7 16h2M11 16h2M15 16h2"/>
+    </symbol>
+    <symbol id="icon-controltextile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 2.5 8 5.5h2L9 2.5ZM15 2.5l-1 3h2l-1-3Z"/>
+      <path d="M9 5.5v2M15 5.5v2"/>
+      <circle cx="12" cy="14.5" r="7"/>
+      <circle cx="12" cy="14.5" r="2.5"/>
+      <path d="M12 7.5V9M12 20v1.5M5 14.5h1.5M17.5 14.5H19M7 9.5l1.1 1.1M17 9.5l-1.1 1.1M7 19.5l1.1-1.1M17 19.5l-1.1 1.1"/>
+    </symbol>
+    <symbol id="icon-smartenergy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13.2 2.5 5.5 13H11l-1 8.5 8-11H12l1.2-8Z"/>
+    </symbol>
+    <symbol id="icon-simenergy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2.5 12H6.5"/>
+      <path d="M6.5 9v6M9 10v4"/>
+      <path d="M9 12h3l1.3-2.5 2 5 2-5 1.2 2.5H21"/>
+    </symbol>
+    <symbol id="icon-audiosense" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 12c1.6 0 1.6-5 3.2-5s1.6 10 3.2 10 1.6-10 3.2-10 1.6 5 3.2 5H22"/>
+    </symbol>
+    <symbol id="icon-controlcore" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10.5" cy="13" r="6"/>
+      <path d="M16.5 13H21"/>
+      <path d="M8.5 15v-4l2 2 2-2v4"/>
+      <path d="M8 7V4M13 7V4"/>
+    </symbol>
+  </svg>
+
   <a class="skip-link" href="#contenido">Ir al contenido</a>
 
   <header class="site-header">
@@ -87,12 +119,12 @@
         <aside class="portfolio-index" aria-labelledby="portfolio-index-title">
           <p class="portfolio-index__label" id="portfolio-index-title">Tecnología propia</p>
           <ol class="portfolio-index__list">
-            <li><a href="#factorytwin"><span class="portfolio-index__num">01</span><span class="portfolio-index__name">FactoryTwin</span><span class="portfolio-index__focus">Ingeniería industrial</span></a></li>
-            <li><a href="#controltextile"><span class="portfolio-index__num">02</span><span class="portfolio-index__name">ControlTextile</span><span class="portfolio-index__focus">Monitoreo textil</span></a></li>
-            <li><a href="#smartenergy"><span class="portfolio-index__num">03</span><span class="portfolio-index__name">SmartEnergy</span><span class="portfolio-index__focus">Análisis energético</span></a></li>
-            <li><a href="#simenergy"><span class="portfolio-index__num">04</span><span class="portfolio-index__name">SimEnergy</span><span class="portfolio-index__focus">Simulación eléctrica</span></a></li>
-            <li><a href="#audiosense"><span class="portfolio-index__num">05</span><span class="portfolio-index__name">AudioSense</span><span class="portfolio-index__focus">Análisis acústico</span></a></li>
-            <li><a href="#controlcore"><span class="portfolio-index__num">06</span><span class="portfolio-index__name">ControlCore</span><span class="portfolio-index__focus">Control industrial</span></a></li>
+            <li><a href="#factorytwin"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-factorytwin"></use></svg></span><span class="portfolio-index__name">FactoryTwin</span><span class="portfolio-index__focus">Ingeniería industrial</span></a></li>
+            <li><a href="#controltextile"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-controltextile"></use></svg></span><span class="portfolio-index__name">ControlTextile</span><span class="portfolio-index__focus">Monitoreo textil</span></a></li>
+            <li><a href="#smartenergy"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-smartenergy"></use></svg></span><span class="portfolio-index__name">SmartEnergy</span><span class="portfolio-index__focus">Análisis energético</span></a></li>
+            <li><a href="#simenergy"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-simenergy"></use></svg></span><span class="portfolio-index__name">SimEnergy</span><span class="portfolio-index__focus">Simulación eléctrica</span></a></li>
+            <li><a href="#audiosense"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-audiosense"></use></svg></span><span class="portfolio-index__name">AudioSense</span><span class="portfolio-index__focus">Análisis acústico</span></a></li>
+            <li><a href="#controlcore"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-controlcore"></use></svg></span><span class="portfolio-index__name">ControlCore</span><span class="portfolio-index__focus">Control industrial</span></a></li>
           </ol>
           <a class="portfolio-index__link" href="assets/pdf/makeAutomatic_Portfolio.pdf" target="_blank" rel="noopener noreferrer" aria-label="Portafolio consolidado de tecnología propia (PDF, nueva pestaña)">
             Portafolio consolidado <span>PDF</span>
@@ -118,7 +150,7 @@
         <div class="product-grid">
           <article class="product-card" id="factorytwin" aria-labelledby="product-factorytwin">
             <div class="product-card__meta">
-              <span class="product-card__index" aria-hidden="true">01</span>
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-factorytwin"></use></svg></span>
               <span class="product-card__focus">Ingeniería industrial</span>
             </div>
             <h3 id="product-factorytwin">FactoryTwin</h3>
@@ -139,7 +171,7 @@
 
           <article class="product-card" id="controltextile" aria-labelledby="product-controltextile">
             <div class="product-card__meta">
-              <span class="product-card__index" aria-hidden="true">02</span>
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-controltextile"></use></svg></span>
               <span class="product-card__focus">Monitoreo textil</span>
             </div>
             <h3 id="product-controltextile">ControlTextile</h3>
@@ -160,7 +192,7 @@
 
           <article class="product-card" id="smartenergy" aria-labelledby="product-smartenergy">
             <div class="product-card__meta">
-              <span class="product-card__index" aria-hidden="true">03</span>
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-smartenergy"></use></svg></span>
               <span class="product-card__focus">Análisis energético</span>
             </div>
             <h3 id="product-smartenergy">SmartEnergy</h3>
@@ -181,7 +213,7 @@
 
           <article class="product-card" id="simenergy" aria-labelledby="product-simenergy">
             <div class="product-card__meta">
-              <span class="product-card__index" aria-hidden="true">04</span>
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-simenergy"></use></svg></span>
               <span class="product-card__focus">Simulación eléctrica</span>
             </div>
             <h3 id="product-simenergy">SimEnergy</h3>
@@ -202,7 +234,7 @@
 
           <article class="product-card" id="audiosense" aria-labelledby="product-audiosense">
             <div class="product-card__meta">
-              <span class="product-card__index" aria-hidden="true">05</span>
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-audiosense"></use></svg></span>
               <span class="product-card__focus">Análisis acústico</span>
             </div>
             <h3 id="product-audiosense">AudioSense</h3>
@@ -223,7 +255,7 @@
 
           <article class="product-card" id="controlcore" aria-labelledby="product-controlcore">
             <div class="product-card__meta">
-              <span class="product-card__index" aria-hidden="true">06</span>
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-controlcore"></use></svg></span>
               <span class="product-card__focus">Control industrial</span>
             </div>
             <h3 id="product-controlcore">ControlCore</h3>
@@ -269,12 +301,9 @@
             </div>
             <h2 id="donsin-title">DONSIN — Distribuidor autorizado en Colombia</h2>
             <p class="lead lead--light">
-              Soluciones robóticas de soldadura para procesos industriales. makeAutomatic actúa como distribuidor autorizado de DONSIN en Colombia.
+              Soluciones robóticas de soldadura para aplicaciones industriales y colaborativas.
             </p>
           </div>
-          <aside class="donsin-note" aria-label="Aclaración sobre la tecnología DONSIN">
-            <p>DONSIN es un fabricante independiente. Su tecnología se presenta de forma separada de nuestro portafolio de tecnología propia.</p>
-          </aside>
         </div>
 
         <div class="donsin-grid">
@@ -283,9 +312,8 @@
               <img src="assets/images/donsin/donsin-01.png" alt="Estaciones de soldadura con robots colaborativos DONSIN" width="345" height="285" loading="lazy">
             </div>
             <div class="donsin-card__body">
-              <span class="donsin-card__index" aria-hidden="true">01</span>
-              <h3 id="donsin-line-1">Robots colaborativos de soldadura</h3>
-              <p>Células de soldadura colaborativa con brazos robóticos integrados en estaciones de trabajo.</p>
+              <h3 id="donsin-line-1">Soldadura robótica colaborativa</h3>
+              <p>Estaciones de soldadura con robots colaborativos para aplicaciones industriales flexibles.</p>
             </div>
           </article>
 
@@ -294,9 +322,8 @@
               <img src="assets/images/donsin/donsin-02.png" alt="Sistema de soldadura industrial sin programación manual con estructura de pórtico DONSIN" width="342" height="282" loading="lazy">
             </div>
             <div class="donsin-card__body">
-              <span class="donsin-card__index" aria-hidden="true">02</span>
-              <h3 id="donsin-line-2">Robots industriales de soldadura sin programación manual</h3>
-              <p>Soluciones de soldadura industrial diseñadas para operar sin programación manual de trayectorias.</p>
+              <h3 id="donsin-line-2">Soldadura robótica sin programación manual</h3>
+              <p>Sistemas industriales con reconocimiento visual y planificación automática de trayectorias.</p>
             </div>
           </article>
 
@@ -305,9 +332,8 @@
               <img src="assets/images/donsin/donsin-00.png" alt="Robots industriales alrededor de una celda de soldadura DONSIN" width="408" height="344" loading="lazy">
             </div>
             <div class="donsin-card__body">
-              <span class="donsin-card__index" aria-hidden="true">03</span>
-              <h3 id="donsin-line-3">Soluciones robóticas de soldadura industrial</h3>
-              <p>Soluciones robóticas para procesos de soldadura industrial.</p>
+              <h3 id="donsin-line-3">Soldadura robótica industrial</h3>
+              <p>Soluciones robotizadas para la automatización de procesos de soldadura industrial.</p>
             </div>
           </article>
         </div>
