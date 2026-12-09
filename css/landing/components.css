@@ -94,10 +94,9 @@
 .eyebrow {
   margin-bottom: 0.7rem;
   color: var(--color-petrol);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
 }
 
 .eyebrow--light {
@@ -193,8 +192,8 @@
 }
 
 .hero h1 {
-  max-width: 15ch;
-  margin-bottom: 0.95rem;
+  max-width: 14ch;
+  margin-bottom: 1.2rem;
 }
 
 .hero .lead {
@@ -231,19 +230,17 @@
   align-items: center;
   gap: 0.75rem;
   width: min(100%, 560px);
-  margin-top: 1.05rem;
-  padding: 0.6rem 0.75rem;
+  margin-top: 1.3rem;
+  padding: 0.75rem 0.9rem;
   border: 1px solid var(--color-line);
   border-radius: var(--radius-md);
-  background: var(--color-bg-soft);
-  transition:
-    background var(--transition),
-    border-color var(--transition);
+  background: var(--surface-raised);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition);
 }
 
-.hero-donsin:hover {
+.hero-donsin:is(:hover, :focus-visible) {
   border-color: var(--color-petrol);
-  background: var(--color-bg-alt);
 }
 
 .hero-donsin__logo {
@@ -268,10 +265,9 @@
 
 .hero-donsin__title {
   color: var(--color-petrol);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
+  line-height: 1.35;
 }
 
 .hero-donsin__desc {
@@ -296,18 +292,16 @@
 .portfolio-index {
   padding: clamp(1.15rem, 2.5vw, 1.5rem);
   border: 1px solid var(--color-line);
-  border-radius: var(--radius-md);
-  background: var(--color-bg-soft);
-  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-lg);
+  background: var(--surface-raised);
+  box-shadow: var(--shadow-sm), 0 20px 36px -18px rgb(3 10 16 / 82%);
 }
 
 .portfolio-index__label {
   margin-bottom: 0.55rem;
   color: var(--color-petrol);
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  font-size: 0.9rem;
+  font-weight: 650;
 }
 
 .portfolio-index__list a {
@@ -397,15 +391,16 @@
   padding: clamp(1.1rem, 1.9vw, 1.55rem);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-md);
-  background: var(--color-bg-soft);
+  background: var(--surface-raised);
+  box-shadow: var(--shadow-sm);
   transition:
     border-color var(--transition),
     box-shadow var(--transition);
 }
 
-.product-card:hover {
+.product-card:is(:hover, :focus-within, :target) {
   border-color: var(--color-line-strong);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-sm), var(--shadow-md);
 }
 
 .product-card__meta {
@@ -432,14 +427,10 @@
 }
 
 .product-card__focus {
-  padding: 0.24rem 0.45rem;
-  border-radius: 2px;
-  background: var(--color-petrol-soft);
   color: var(--color-petrol);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-align: right;
 }
 
 .product-card h3 {
@@ -491,9 +482,8 @@
 .product-card__value {
   margin: 0 0 1rem;
   padding: 0.68rem 0.85rem;
-  border: 1px solid var(--color-line);
-  border-radius: var(--radius-sm);
-  background: var(--color-petrol-soft);
+  border-left: 2px solid var(--color-line-strong);
+  background: rgb(7 21 31 / 27%);
   color: #d9e3ea;
   font-size: 0.88rem;
   line-height: 1.55;
@@ -559,7 +549,7 @@
   border: 1px solid var(--color-line);
   border-left: 2px solid var(--color-petrol);
   border-radius: var(--radius-md);
-  background: var(--color-petrol-soft);
+  background: linear-gradient(105deg, #223b46, var(--color-bg-soft));
 }
 
 .portfolio-band p {
@@ -588,7 +578,6 @@
   max-width: 24ch;
   margin: 0.9rem 0 0.65rem;
   color: var(--color-ink);
-  font-size: clamp(1.8rem, 1.5rem + 1.4vw, 2.6rem);
   line-height: 1.14;
 }
 
@@ -610,7 +599,7 @@
 
 .donsin-logo {
   width: auto;
-  height: 24px;
+  height: 30px;
 }
 
 .donsin-brand__note {
@@ -626,12 +615,12 @@
   flex-direction: column;
   overflow: hidden;
   border: 1px solid var(--color-line);
-  border-radius: var(--radius-md);
-  background: var(--color-bg-soft);
-  transition: border-color var(--transition);
+  border-radius: var(--radius-lg);
+  background: var(--surface-raised);
+  box-shadow: var(--shadow-sm), 0 15px 26px -16px rgb(3 10 16 / 80%);
 }
 
-.donsin-card:hover {
+.donsin-card:last-child {
   border-color: var(--color-line-strong);
 }
 
@@ -640,8 +629,10 @@
   flex: none;
   overflow: hidden;
   aspect-ratio: 1.19;
-  border-bottom: 1px solid var(--color-line);
-  background: #0b1621;
+  margin: 0.45rem 0.45rem 0;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: radial-gradient(ellipse at 50% 32%, #25404e, var(--color-bg-deep) 78%);
 }
 
 .donsin-card__media img {
@@ -650,6 +641,16 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .donsin-card__media img {
+    transition: transform 240ms ease-out;
+  }
+
+  .donsin-card:hover .donsin-card__media img {
+    transform: scale(1.025);
+  }
 }
 
 .donsin-card__body {
@@ -850,14 +851,6 @@
 @media (max-width: 640px) {
   .hero__disciplines li:not(:last-child)::after {
     margin-left: 0.5rem;
-  }
-
-  .donsin-card h3 {
-    min-height: 2.6em;
-  }
-
-  .donsin-card p {
-    min-height: 4.65em;
   }
 
   .cap-list > div {

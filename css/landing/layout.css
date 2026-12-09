@@ -23,26 +23,49 @@
 }
 
 .hero {
-  padding: clamp(2rem, 3.6vw, 3.25rem) 0 clamp(1.75rem, 3.2vw, 2.75rem);
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(3rem, 7vw, 6.5rem) clamp(2.5rem, 5vw, 4.75rem);
+  background:
+    radial-gradient(ellipse at 82% 10%, #294955 0%, transparent 64%),
+    linear-gradient(155deg, var(--color-bg-deep), var(--color-bg) 68%);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-radial-gradient(
+    ellipse at 92% -24%,
+    transparent 0 31px,
+    rgb(169 220 215 / 7%) 32px 33px,
+    transparent 34px 39px
+  );
+  mask-image: radial-gradient(ellipse at top right, black 0%, transparent 69%);
 }
 
 .hero__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(310px, 0.72fr);
+  grid-template-columns: minmax(0, 1.55fr) minmax(330px, 0.9fr);
   align-items: center;
-  gap: clamp(1.75rem, 3.2vw, 3rem);
+  gap: clamp(2rem, 5vw, 5rem);
 }
 
 .section {
-  padding: clamp(2.25rem, 4vw, 3.25rem) 0;
+  padding-block: clamp(2.75rem, 5.5vw, 5rem);
 }
 
 .section--soft {
-  background: var(--color-bg-alt);
+  background: linear-gradient(110deg, var(--color-bg-alt), var(--color-bg));
 }
 
 .section--donsin {
-  background: var(--color-bg-alt);
+  border-block: 1px solid var(--color-line);
+  background:
+    radial-gradient(ellipse at 78% 18%, #284855, transparent 62%),
+    linear-gradient(165deg, var(--color-bg-deep), var(--color-bg-alt));
   color: var(--color-dark-text);
 }
 
@@ -51,7 +74,7 @@
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
   align-items: end;
   gap: clamp(1.5rem, 3vw, 2.5rem);
-  margin-bottom: clamp(1.4rem, 2.8vw, 2rem);
+  margin-bottom: clamp(1.75rem, 3.4vw, 2.75rem);
 }
 
 .product-grid {
@@ -64,8 +87,14 @@
 .donsin-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 0.85rem;
-  margin-top: clamp(1.5rem, 3vw, 2rem);
+  gap: clamp(0.85rem, 1.6vw, 1.4rem);
+  margin-top: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+@media (min-width: 1050px) {
+  .donsin-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 1.15fr);
+  }
 }
 
 .about {

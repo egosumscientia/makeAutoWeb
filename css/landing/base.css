@@ -49,13 +49,13 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(2.55rem, 1.8rem + 3.4vw, 4.3rem);
-  line-height: 1.04;
-  letter-spacing: -0.035em;
+  font-size: clamp(2.45rem, 1.35rem + 3.8vw, 4.9rem);
+  line-height: 1;
+  letter-spacing: -0.05em;
 }
 
 h2 {
-  font-size: clamp(1.95rem, 1.55rem + 1.7vw, 3rem);
+  font-size: clamp(2rem, 1.4rem + 2.15vw, 3.25rem);
   line-height: 1.1;
   letter-spacing: -0.03em;
 }
