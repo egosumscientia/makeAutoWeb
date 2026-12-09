@@ -7,7 +7,8 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(16, 30, 44, 0.94);
+  background: var(--color-bg);
+  background: color-mix(in srgb, var(--color-bg) 94%, transparent);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-line);
@@ -27,8 +28,9 @@
   isolation: isolate;
   padding-block: clamp(3rem, 7vw, 6.5rem) clamp(2.5rem, 5vw, 4.75rem);
   background:
-    radial-gradient(ellipse at 82% 10%, #294955 0%, transparent 64%),
-    linear-gradient(155deg, var(--color-bg-deep), var(--color-bg) 68%);
+    radial-gradient(ellipse at 84% 8%, var(--light-cool), transparent 76%),
+    radial-gradient(ellipse at 18% 42%, var(--light-warm), transparent 70%),
+    linear-gradient(155deg, var(--color-bg-deep), var(--color-bg) 82%);
 }
 
 .hero::before {
@@ -40,7 +42,7 @@
   background: repeating-radial-gradient(
     ellipse at 92% -24%,
     transparent 0 31px,
-    rgb(169 220 215 / 7%) 32px 33px,
+    rgb(169 220 215 / 3.5%) 32px,
     transparent 34px 39px
   );
   mask-image: radial-gradient(ellipse at top right, black 0%, transparent 69%);
@@ -55,16 +57,19 @@
 
 .section {
   padding-block: clamp(2.75rem, 5.5vw, 5rem);
+  background: radial-gradient(ellipse at 18% 45%, var(--light-warm), transparent 73%);
 }
 
 .section--soft {
-  background: linear-gradient(110deg, var(--color-bg-alt), var(--color-bg));
+  background:
+    radial-gradient(ellipse at 75% 50%, var(--light-warm), transparent 75%),
+    linear-gradient(110deg, var(--color-bg-alt), var(--color-bg));
 }
 
 .section--donsin {
   border-block: 1px solid var(--color-line);
   background:
-    radial-gradient(ellipse at 78% 18%, #284855, transparent 62%),
+    radial-gradient(ellipse at 78% 18%, var(--light-cool), transparent 78%),
     linear-gradient(165deg, var(--color-bg-deep), var(--color-bg-alt));
   color: var(--color-dark-text);
 }

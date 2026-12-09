@@ -1,10 +1,10 @@
 :root {
   color-scheme: dark;
 
-  --color-bg: #101e2c;
-  --color-bg-alt: #10222d;
-  --color-bg-deep: #0b1621;
-  --color-bg-soft: #1a2e3b;
+  --color-bg: #152432;
+  --color-bg-alt: #172a35;
+  --color-bg-deep: #111e2b;
+  --color-bg-soft: #203440;
   --color-ink: #f1f5f7;
   --color-ink-strong: #101e2c;
   --color-text: #b5c2ce;
@@ -14,8 +14,8 @@
   --color-petrol-strong: #a9dcd7;
   --color-petrol-soft: #223544;
   --color-petrol-light: #8ccbc6;
-  --color-line: #344957;
-  --color-line-strong: #5b7282;
+  --color-line: #354853;
+  --color-line-strong: #607785;
   --color-dark: #0c1722;
   --color-dark-2: #192937;
   --color-dark-text: #f1f5f7;
@@ -25,13 +25,16 @@
   --container: 1240px;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
 
-  --radius-sm: 3px;
-  --radius-md: 6px;
-  --radius-lg: 8px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 11px;
 
-  --surface-raised: linear-gradient(155deg, #213846, #172936 60%, #132330);
-  --shadow-sm: inset 0 1px rgb(202 241 237 / 9%), 0 3px 5px rgb(5 12 18 / 28%);
-  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.26);
+  --light-cool: rgb(101 153 153 / 19%);
+  --light-warm: rgb(178 153 122 / 8%);
+  --surface-raised: linear-gradient(155deg, #29404b, #223541 60%, #1d2e3b);
+  --surface-accent: linear-gradient(155deg, rgb(250 242 222 / 25%), transparent 78%);
+  --shadow-sm: inset 0 1px rgb(244 237 218 / 10%), 0 4px 10px rgb(7 15 24 / 18%);
+  --shadow-md: 0 15px 36px -8px rgb(7 15 24 / 29%);
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
