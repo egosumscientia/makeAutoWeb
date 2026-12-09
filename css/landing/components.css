@@ -306,7 +306,7 @@
 
 .portfolio-index__list a {
   display: grid;
-  grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+  grid-template-columns: 1.5rem minmax(0, 1fr) minmax(0, 8.5rem);
   align-items: center;
   gap: 0.55rem;
   padding: 0.5rem 0;
@@ -899,12 +899,18 @@
 }
 
 @media (max-width: 420px) {
-  .portfolio-index__focus {
-    display: none;
-  }
-
   .portfolio-index__list a {
     grid-template-columns: 1.55rem minmax(0, 1fr);
+    row-gap: 0;
+  }
+
+  .portfolio-index__icon {
+    grid-row: span 2;
+  }
+
+  .portfolio-index__focus {
+    grid-column: 2;
+    text-align: left;
   }
 
   .hero-donsin {

@@ -1,0 +1,156 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Mecatria \174 Ficha de producto)
+/Author (makeAutomatic)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Lang (es)
+/Annots [ 9 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Length 5003
+>>
+stream
+.835294 .87451 .890196 RG 1 w 52 46 m 541 46 l S
+.258824 .329412 .415686 rg BT /F1 8 Tf 1 0 0 1 52 32 Tm (Mecatria  |  Ficha de producto) Tj ET
+.258824 .329412 .415686 rg BT /F1 8 Tf 1 0 0 1 536.552 32 Tm (1) Tj ET
+.031373 .443137 .478431 rg BT /F2 11 Tf 1 0 0 1 64 770.89 Tm (makeAutomatic / TECNOLOG\315A PROPIA) Tj ET
+.078431 .176471 .258824 rg BT /F2 34 Tf 1 0 0 1 64 713.04 Tm (Mecatria) Tj ET
+.031373 .443137 .478431 rg BT /F2 11 Tf 1 0 0 1 64 690.14 Tm (by makeAutomatic) Tj ET
+.258824 .329412 .415686 rg BT /F1 16 Tf 1 0 0 1 64 658.29 Tm (Plataforma de ingenier\355a rob\363tica industrial) Tj ET
+.258824 .329412 .415686 rg BT /F1 16 Tf 1 0 0 1 64 636.69 Tm (independiente de fabricantes) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 64 606 Tm (Tecnolog\355a propia de makeAutomatic basada en modelos matem\341ticos y principios f\355sicos para) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 64 591.825 Tm (estudiar mecanismos, sistemas mecatr\363nicos y celdas rob\363ticas mediante simulaci\363n) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 64 577.65 Tm (computacional.) Tj ET
+.031373 .443137 .478431 rg BT /F2 13 Tf 1 0 0 1 64 553 Tm (Enfoque funcional) Tj ET
+.929412 .94902 .956863 rg 58.1378 499.65 483 42.35 re f
+.078431 .176471 .258824 rg BT /F2 10.5 Tf 1 0 0 1 66.1378 524.5 Tm (Mecanismos) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 524.5 Tm (Modelado de mecanismos y an\341lisis de su movimiento mediante) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 510.325 Tm (cinem\341tica y din\341mica multicuerpo.) Tj ET
+.835294 .87451 .890196 RG 0.4 w 58.1378 499.65 m 541.138 499.65 l S
+.078431 .176471 .258824 rg BT /F2 10.5 Tf 1 0 0 1 66.1378 482.15 Tm (Dise\361o mec\341nico) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 482.15 Tm (An\341lisis estructural y dimensionamiento de actuadores a partir de las) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 467.975 Tm (cargas y condiciones de dise\361o.) Tj ET
+.835294 .87451 .890196 RG 0.4 w 58.1378 457.3 m 541.138 457.3 l S
+.929412 .94902 .956863 rg 58.1378 414.95 483 42.35 re f
+.078431 .176471 .258824 rg BT /F2 10.5 Tf 1 0 0 1 66.1378 439.8 Tm (Modelado multif\355sico) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 439.8 Tm (Representaci\363n de sistemas el\351ctricos, t\351rmicos, energ\351ticos y de) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 425.625 Tm (control.) Tj ET
+.835294 .87451 .890196 RG 0.4 w 58.1378 414.95 m 541.138 414.95 l S
+.078431 .176471 .258824 rg BT /F2 10.5 Tf 1 0 0 1 66.1378 397.45 Tm (Simulaci\363n f\355sica) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 397.45 Tm (Detecci\363n de colisiones y planificaci\363n de trayectorias dentro de) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 383.275 Tm (escenarios simulados.) Tj ET
+.835294 .87451 .890196 RG 0.4 w 58.1378 372.6 m 541.138 372.6 l S
+.929412 .94902 .956863 rg 58.1378 330.25 483 42.35 re f
+.078431 .176471 .258824 rg BT /F2 10.5 Tf 1 0 0 1 66.1378 355.1 Tm (Ingenier\355a de celdas) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 355.1 Tm (Dise\361o y simulaci\363n de configuraciones de celdas rob\363ticas y sus) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 340.925 Tm (secuencias de trabajo.) Tj ET
+.835294 .87451 .890196 RG 0.4 w 58.1378 330.25 m 541.138 330.25 l S
+.078431 .176471 .258824 rg BT /F2 10.5 Tf 1 0 0 1 66.1378 312.75 Tm (Programaci\363n fuera de) Tj ET
+.078431 .176471 .258824 rg BT /F2 10.5 Tf 1 0 0 1 66.1378 298.575 Tm (l\355nea) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 312.75 Tm (Preparaci\363n de programas y trayectorias mediante formatos) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 298.575 Tm (neutrales, independientes del fabricante.) Tj ET
+.835294 .87451 .890196 RG 0.4 w 58.1378 287.9 m 541.138 287.9 l S
+.929412 .94902 .956863 rg 58.1378 245.55 483 42.35 re f
+.078431 .176471 .258824 rg BT /F2 10.5 Tf 1 0 0 1 66.1378 270.4 Tm (Documentaci\363n t\351cnica) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 270.4 Tm (Generaci\363n de documentaci\363n de ingenier\355a con modelos,) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 211.138 256.225 Tm (supuestos y resultados de simulaci\363n.) Tj ET
+.835294 .87451 .890196 RG 0.4 w 58.1378 245.55 m 541.138 245.55 l S
+.031373 .443137 .478431 rg BT /F2 13 Tf 1 0 0 1 64 219.55 Tm (Valor para la operaci\363n) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 64 199.55 Tm (Permite comparar alternativas de dise\361o y documentar los supuestos y resultados de simulaci\363n) Tj ET
+.078431 .176471 .258824 rg BT /F1 10.5 Tf 1 0 0 1 64 185.375 Tm (que respaldan las decisiones de ingenier\355a.) Tj ET
+.258824 .329412 .415686 rg BT /F1 9 Tf 1 0 0 1 64 156.55 Tm (M\341s informaci\363n:) Tj ET
+.031373 .443137 .478431 rg BT /F1 9 Tf 1 0 0 1 135.019 156.55 Tm (makeautomatic.com) Tj ET
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 135.019 153.55 215.542 165.55 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057makeautomatic\056com)
+>>
+/P 4 0 R
+>>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000119 00000 n 
+0000000178 00000 n 
+0000000227 00000 n 
+0000000455 00000 n 
+0000005510 00000 n 
+0000005551 00000 n 
+0000005658 00000 n 
+0000005770 00000 n 
+trailer
+<<
+/Size 10
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+5962
+%%EOF

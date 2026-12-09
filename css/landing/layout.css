@@ -142,6 +142,24 @@
   }
 }
 
+@media (min-width: 761px) {
+  .product-card.product-card--wide {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    grid-template-rows: auto auto auto auto 1fr auto;
+    column-gap: clamp(1.5rem, 3vw, 2.75rem);
+  }
+
+  .product-card--wide .cap-list {
+    grid-area: 1 / 2 / 6;
+  }
+
+  .product-card--wide .product-card__link {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (max-width: 760px) {
   .product-grid {
     grid-template-columns: minmax(0, 1fr);
