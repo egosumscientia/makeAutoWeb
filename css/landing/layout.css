@@ -125,6 +125,14 @@
 }
 
 @media (max-width: 1040px) {
+  .hero {
+    padding-block-end: 1.5rem;
+  }
+
+  #tecnologia {
+    padding-block-start: 1.5rem;
+  }
+
   .hero__grid,
   .section-head,
   .about,
