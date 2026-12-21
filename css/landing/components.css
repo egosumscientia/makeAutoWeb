@@ -538,33 +538,6 @@
   transform: translate(2px, -2px);
 }
 
-/* Advisory card */
-.product-card--advisory .product-card__meta {
-  grid-row: 1;
-}
-
-.product-card--advisory h3 {
-  grid-row: 2;
-}
-
-.product-card--advisory .product-card__desc {
-  grid-row: 3 / 5;
-  align-self: start;
-  margin-bottom: 0;
-}
-
-.product-card--advisory .cap-list {
-  grid-row: 5;
-}
-
-.product-card--advisory .product-card__value {
-  grid-row: 6;
-}
-
-.product-card--advisory .product-card__link {
-  grid-row: 7;
-}
-
 /* White Papers modal */
 :root.modal-open {
   overflow: hidden;
