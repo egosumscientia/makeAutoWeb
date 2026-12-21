@@ -538,6 +538,19 @@
   transform: translate(2px, -2px);
 }
 
+/* Last two cards: independent text flow, bottom-aligned lower blocks */
+#mecatria,
+.product-card--advisory {
+  display: flex;
+  flex-direction: column;
+  grid-row: auto;
+}
+
+#mecatria .cap-list,
+.product-card--advisory .cap-list {
+  margin-top: auto;
+}
+
 /* White Papers modal */
 :root.modal-open {
   overflow: hidden;
