@@ -539,41 +539,30 @@
 }
 
 /* Advisory card */
-.product-card--advisory {
-  display: flex;
-  flex-direction: column;
+.product-card--advisory .product-card__meta {
+  grid-row: 1;
+}
+
+.product-card--advisory h3 {
+  grid-row: 2;
 }
 
 .product-card--advisory .product-card__desc {
-  min-height: 0;
+  grid-row: 3 / 5;
+  align-self: start;
+  margin-bottom: 0;
 }
 
-.advisory-card__areas {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.35rem 1.1rem;
-  margin-block: auto;
+.product-card--advisory .cap-list {
+  grid-row: 5;
 }
 
-.advisory-card__areas li {
-  position: relative;
-  padding: 0.65rem 0 0.65rem 0.9rem;
-  border-bottom: 1px solid var(--color-line);
-  color: var(--color-ink);
-  font-size: 0.85rem;
-  font-weight: 600;
-  line-height: 1.45;
+.product-card--advisory .product-card__value {
+  grid-row: 6;
 }
 
-.advisory-card__areas li::before {
-  content: "";
-  position: absolute;
-  top: calc(0.65rem + 0.73em);
-  left: 0;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--color-petrol);
+.product-card--advisory .product-card__link {
+  grid-row: 7;
 }
 
 /* White Papers modal */
@@ -1103,10 +1092,6 @@
     grid-template-columns: minmax(0, 1fr);
     gap: 0.1rem;
     padding: 0.5rem 0;
-  }
-
-  .advisory-card__areas {
-    grid-template-columns: minmax(0, 1fr);
   }
 
   .donsin-grid {
