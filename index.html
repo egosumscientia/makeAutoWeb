@@ -26,7 +26,7 @@
   <meta name="twitter:image" content="https://makeautomatic.com/assets/images/makeAutomatic_v2.png">
   <meta name="twitter:image:alt" content="Logotipo de makeAutomatic">
 
-  <link rel="stylesheet" href="css/landing.css?v=20261221">
+  <link rel="stylesheet" href="css/landing.css?v=20261221b">
 </head>
 <body>
   <svg class="icon-sprite" width="0" height="0" aria-hidden="true" focusable="false">
@@ -300,9 +300,9 @@
               Tecnología propia de makeAutomatic basada en modelos matemáticos y principios físicos para estudiar mecanismos, sistemas mecatrónicos y celdas robóticas mediante simulación computacional.
             </p>
             <dl class="cap-list">
-              <div><dt>Mecanismos y diseño</dt><dd>Modelado de mecanismos, cinemática y dinámica multicuerpo. Diseño mecánico, análisis estructural y dimensionamiento de actuadores.</dd></div>
-              <div><dt>Sistemas y simulación</dt><dd>Modelado eléctrico, térmico, energético y de control. Simulación física, detección de colisiones y planificación de trayectorias.</dd></div>
-              <div><dt>Celdas robóticas</dt><dd>Ingeniería y simulación de celdas, programación fuera de línea mediante formatos neutrales y generación de documentación técnica de ingeniería.</dd></div>
+              <div><dt>Mecanismos y diseño</dt><dd>Cinemática, dinámica multicuerpo, diseño mecánico y dimensionamiento de actuadores.</dd></div>
+              <div><dt>Sistemas y simulación</dt><dd>Modelado multifísico, simulación, detección de colisiones y planificación de trayectorias.</dd></div>
+              <div><dt>Celdas robóticas</dt><dd>Diseño y simulación de celdas, programación fuera de línea y documentación técnica.</dd></div>
             </dl>
             <p class="product-card__value"><span>Valor para la operación</span>Permite comparar alternativas de diseño y documentar los supuestos y resultados de simulación que respaldan las decisiones de ingeniería.</p>
             <a class="product-card__link" href="assets/pdf/Mecatria_by_makeAutomatic_comercial.pdf" target="_blank" rel="noopener noreferrer" aria-label="Ficha de producto de Mecatria (PDF, nueva pestaña)">
@@ -310,42 +310,38 @@
             </a>
           </article>
 
-          <article class="product-card product-card--papers" id="white-papers" aria-labelledby="product-papers">
+          <article class="product-card product-card--advisory" id="ingenieria-consultoria" aria-labelledby="product-advisory">
             <div class="product-card__meta">
-              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-papers"></use></svg></span>
-              <span class="product-card__focus">Biblioteca técnica</span>
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-engineering"></use></svg></span>
+              <span class="product-card__focus">Servicios de ingeniería</span>
             </div>
-            <h3 id="product-papers">White Papers</h3>
-            <p class="product-card__desc product-card__desc--papers">
-              Fundamentos científicos y tecnológicos de nuestras siete plataformas industriales.
+            <h3 id="product-advisory">Ingeniería, asesoría y consultoría industrial</h3>
+            <p class="product-card__desc">
+              Ofrecemos soluciones especializadas de ingeniería para el análisis, diagnóstico, diseño, simulación y optimización de sistemas y procesos industriales.
             </p>
-            <p class="product-card__papers-note">Siete documentos en PDF</p>
-            <button class="product-card__link product-card__link--button" type="button" data-papers-open aria-haspopup="dialog" aria-controls="whitepapers-modal">
-              Consultar publicaciones <span class="product-card__ext">PDF</span>
-            </button>
+            <ul class="advisory-card__areas" aria-label="Áreas de servicio">
+              <li>Automatización y control industrial</li>
+              <li>Eficiencia y sistemas energéticos</li>
+              <li>Robótica y mecatrónica</li>
+              <li>Optimización de sistemas productivos</li>
+              <li>Diagnóstico de maquinaria industrial</li>
+              <li>Modelado y simulación computacional</li>
+            </ul>
+            <a class="product-card__link" href="https://wa.me/573025507916" target="_blank" rel="noopener noreferrer" aria-label="Solicitar una consultoría de ingeniería por WhatsApp (nueva pestaña)">
+              Solicitar una consultoría
+            </a>
           </article>
         </div>
 
-        <section class="advisory-band" aria-labelledby="advisory-title">
-          <div class="advisory-band__intro">
-            <div class="advisory-band__head">
-              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-engineering"></use></svg></span>
-              <p class="advisory-band__label">Servicios de ingeniería</p>
-            </div>
-            <h3 id="advisory-title">Ingeniería, asesoría y consultoría industrial</h3>
-            <p class="advisory-band__desc">Ofrecemos soluciones especializadas de ingeniería para el análisis, diagnóstico, diseño, simulación y optimización de sistemas y procesos industriales.</p>
-            <div class="advisory-band__actions">
-              <a class="btn btn--primary" href="https://wa.me/573025507916" target="_blank" rel="noopener noreferrer">Solicitar una consultoría</a>
-            </div>
+        <section class="papers-band" aria-labelledby="papers-band-title">
+          <div>
+            <p class="papers-band__label">Biblioteca técnica</p>
+            <h3 id="papers-band-title">White Papers</h3>
+            <p>Fundamentos científicos y tecnológicos de nuestras siete plataformas industriales.</p>
           </div>
-          <ul class="advisory-band__areas" aria-label="Áreas de servicio">
-            <li>Automatización y control industrial</li>
-            <li>Eficiencia y sistemas energéticos</li>
-            <li>Robótica y mecatrónica</li>
-            <li>Optimización de sistemas productivos</li>
-            <li>Diagnóstico de maquinaria industrial</li>
-            <li>Modelado y simulación computacional</li>
-          </ul>
+          <button class="btn btn--primary" type="button" data-papers-open aria-haspopup="dialog" aria-controls="whitepapers-modal">
+            Consultar publicaciones (PDF)
+          </button>
         </section>
 
         <div class="portfolio-band">
