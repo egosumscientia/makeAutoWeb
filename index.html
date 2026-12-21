@@ -26,7 +26,7 @@
   <meta name="twitter:image" content="https://makeautomatic.com/assets/images/makeAutomatic_v2.png">
   <meta name="twitter:image:alt" content="Logotipo de makeAutomatic">
 
-  <link rel="stylesheet" href="css/landing.css?v=20261209d">
+  <link rel="stylesheet" href="css/landing.css?v=20261221">
 </head>
 <body>
   <svg class="icon-sprite" width="0" height="0" aria-hidden="true" focusable="false">
@@ -63,6 +63,16 @@
       <path d="M3 21h13M6 21v-3l3-5m3-4 3-4m3 0 2 3m0 0-2 3m2-3h2"/>
       <circle cx="10.5" cy="11" r="2.5"/>
       <circle cx="16.5" cy="3.5" r="2"/>
+    </symbol>
+    <symbol id="icon-engineering" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="5"/>
+      <circle cx="12" cy="12" r="1.8"/>
+      <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>
+    </symbol>
+    <symbol id="icon-papers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3.5 4.5H10v15H3.5zM10 4.5h3.5l3 3v12H10"/>
+      <path d="M13.5 4.5v3h3M13.5 10.5h3M13.5 13.5h3M13.5 16.5h3"/>
+      <path d="M5.8 8h2M5.8 11h2M5.8 14h2"/>
     </symbol>
   </svg>
 
@@ -279,7 +289,7 @@
             </a>
           </article>
 
-          <article class="product-card product-card--wide" id="mecatria" aria-labelledby="product-mecatria">
+          <article class="product-card" id="mecatria" aria-labelledby="product-mecatria">
             <div class="product-card__meta">
               <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-mecatria"></use></svg></span>
               <span class="product-card__focus">Ingeniería robótica industrial</span>
@@ -299,7 +309,44 @@
               Ver ficha de producto <span class="product-card__ext">PDF</span>
             </a>
           </article>
+
+          <article class="product-card product-card--papers" id="white-papers" aria-labelledby="product-papers">
+            <div class="product-card__meta">
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-papers"></use></svg></span>
+              <span class="product-card__focus">Biblioteca técnica</span>
+            </div>
+            <h3 id="product-papers">White Papers</h3>
+            <p class="product-card__desc product-card__desc--papers">
+              Fundamentos científicos y tecnológicos de nuestras siete plataformas industriales.
+            </p>
+            <p class="product-card__papers-note">Siete documentos en PDF</p>
+            <button class="product-card__link product-card__link--button" type="button" data-papers-open aria-haspopup="dialog" aria-controls="whitepapers-modal">
+              Consultar publicaciones <span class="product-card__ext">PDF</span>
+            </button>
+          </article>
         </div>
+
+        <section class="advisory-band" aria-labelledby="advisory-title">
+          <div class="advisory-band__intro">
+            <div class="advisory-band__head">
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-engineering"></use></svg></span>
+              <p class="advisory-band__label">Servicios de ingeniería</p>
+            </div>
+            <h3 id="advisory-title">Ingeniería, asesoría y consultoría industrial</h3>
+            <p class="advisory-band__desc">Ofrecemos soluciones especializadas de ingeniería para el análisis, diagnóstico, diseño, simulación y optimización de sistemas y procesos industriales.</p>
+            <div class="advisory-band__actions">
+              <a class="btn btn--primary" href="https://wa.me/573025507916" target="_blank" rel="noopener noreferrer">Solicitar una consultoría</a>
+            </div>
+          </div>
+          <ul class="advisory-band__areas" aria-label="Áreas de servicio">
+            <li>Automatización y control industrial</li>
+            <li>Eficiencia y sistemas energéticos</li>
+            <li>Robótica y mecatrónica</li>
+            <li>Optimización de sistemas productivos</li>
+            <li>Diagnóstico de maquinaria industrial</li>
+            <li>Modelado y simulación computacional</li>
+          </ul>
+        </section>
 
         <div class="portfolio-band">
           <div>
@@ -438,6 +485,92 @@
     </div>
   </footer>
 
-  <script type="module" src="js/core/site.js?v=20261205"></script>
+  <dialog class="papers-modal" id="whitepapers-modal" aria-labelledby="papers-modal-title" aria-describedby="papers-modal-desc">
+    <div class="papers-modal__head">
+      <div>
+        <p class="eyebrow">Biblioteca técnica</p>
+        <h2 id="papers-modal-title">White Papers</h2>
+        <p class="papers-modal__desc" id="papers-modal-desc">Fundamentos científicos y tecnológicos de nuestras siete plataformas industriales.</p>
+      </div>
+      <button class="papers-modal__close" type="button" data-papers-close aria-label="Cerrar ventana de publicaciones">
+        <span aria-hidden="true">&times;</span> Cerrar
+      </button>
+    </div>
+
+    <ul class="papers-list" aria-label="White Papers por plataforma">
+      <li class="papers-item">
+        <div class="papers-item__info">
+          <span class="papers-item__name">FactoryTwin</span>
+          <span class="papers-item__focus">Ingeniería industrial</span>
+        </div>
+        <div class="papers-item__actions">
+          <a class="papers-action papers-action--read" href="assets/pdf/FactoryTwin_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de FactoryTwin (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
+          <a class="papers-action" href="assets/pdf/FactoryTwin_WhitePaper_ES.pdf" download="FactoryTwin_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de FactoryTwin (PDF)">Descargar</a>
+        </div>
+      </li>
+      <li class="papers-item">
+        <div class="papers-item__info">
+          <span class="papers-item__name">ControlTextile</span>
+          <span class="papers-item__focus">Monitoreo textil</span>
+        </div>
+        <div class="papers-item__actions">
+          <a class="papers-action papers-action--read" href="assets/pdf/ControlTextile_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de ControlTextile (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
+          <a class="papers-action" href="assets/pdf/ControlTextile_WhitePaper_ES.pdf" download="ControlTextile_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de ControlTextile (PDF)">Descargar</a>
+        </div>
+      </li>
+      <li class="papers-item">
+        <div class="papers-item__info">
+          <span class="papers-item__name">SmartEnergy</span>
+          <span class="papers-item__focus">Análisis energético</span>
+        </div>
+        <div class="papers-item__actions">
+          <a class="papers-action papers-action--read" href="assets/pdf/SmartEnergy_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de SmartEnergy (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
+          <a class="papers-action" href="assets/pdf/SmartEnergy_WhitePaper_ES.pdf" download="SmartEnergy_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de SmartEnergy (PDF)">Descargar</a>
+        </div>
+      </li>
+      <li class="papers-item">
+        <div class="papers-item__info">
+          <span class="papers-item__name">SimEnergy</span>
+          <span class="papers-item__focus">Simulación eléctrica</span>
+        </div>
+        <div class="papers-item__actions">
+          <a class="papers-action papers-action--read" href="assets/pdf/SimEnergy_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de SimEnergy (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
+          <a class="papers-action" href="assets/pdf/SimEnergy_WhitePaper_ES.pdf" download="SimEnergy_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de SimEnergy (PDF)">Descargar</a>
+        </div>
+      </li>
+      <li class="papers-item">
+        <div class="papers-item__info">
+          <span class="papers-item__name">AudioSense</span>
+          <span class="papers-item__focus">Análisis acústico</span>
+        </div>
+        <div class="papers-item__actions">
+          <a class="papers-action papers-action--read" href="assets/pdf/AudioSense_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de AudioSense (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
+          <a class="papers-action" href="assets/pdf/AudioSense_WhitePaper_ES.pdf" download="AudioSense_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de AudioSense (PDF)">Descargar</a>
+        </div>
+      </li>
+      <li class="papers-item">
+        <div class="papers-item__info">
+          <span class="papers-item__name">ControlCore</span>
+          <span class="papers-item__focus">Control industrial</span>
+        </div>
+        <div class="papers-item__actions">
+          <a class="papers-action papers-action--read" href="assets/pdf/ControlCore_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de ControlCore (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
+          <a class="papers-action" href="assets/pdf/ControlCore_WhitePaper_ES.pdf" download="ControlCore_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de ControlCore (PDF)">Descargar</a>
+        </div>
+      </li>
+      <li class="papers-item">
+        <div class="papers-item__info">
+          <span class="papers-item__name">Mecatria</span>
+          <span class="papers-item__focus">Robótica industrial</span>
+        </div>
+        <div class="papers-item__actions">
+          <a class="papers-action papers-action--read" href="assets/pdf/Mecatria_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de Mecatria (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
+          <a class="papers-action" href="assets/pdf/Mecatria_WhitePaper_ES.pdf" download="Mecatria_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de Mecatria (PDF)">Descargar</a>
+        </div>
+      </li>
+    </ul>
+  </dialog>
+
+  <script type="module" src="js/core/site.js?v=20261221"></script>
 </body>
 </html>
