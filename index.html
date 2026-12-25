@@ -26,7 +26,7 @@
   <meta name="twitter:image" content="https://makeautomatic.com/assets/images/makeAutomatic_v2.png">
   <meta name="twitter:image:alt" content="Logotipo de makeAutomatic">
 
-  <link rel="stylesheet" href="css/landing.css?v=20261221d">
+  <link rel="stylesheet" href="css/landing.css?v=20261225">
 </head>
 <body>
   <svg class="icon-sprite" width="0" height="0" aria-hidden="true" focusable="false">
@@ -63,6 +63,13 @@
       <path d="M3 21h13M6 21v-3l3-5m3-4 3-4m3 0 2 3m0 0-2 3m2-3h2"/>
       <circle cx="10.5" cy="11" r="2.5"/>
       <circle cx="16.5" cy="3.5" r="2"/>
+    </symbol>
+    <symbol id="icon-retivium" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="4.5" r="2"/>
+      <circle cx="4.5" cy="18" r="2"/>
+      <circle cx="19.5" cy="18" r="2"/>
+      <circle cx="12" cy="12" r="1.8"/>
+      <path d="M12 6.5v3.7M10.6 13.3 6.1 16.7M13.4 13.3l4.5 3.4M6.5 18h11"/>
     </symbol>
     <symbol id="icon-engineering" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="12" cy="12" r="5"/>
@@ -141,6 +148,7 @@
             <li><a href="#audiosense"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-audiosense"></use></svg></span><span class="portfolio-index__name">AudioSense</span><span class="portfolio-index__focus">Análisis acústico</span></a></li>
             <li><a href="#controlcore"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-controlcore"></use></svg></span><span class="portfolio-index__name">ControlCore</span><span class="portfolio-index__focus">Control industrial</span></a></li>
             <li><a href="#mecatria"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-mecatria"></use></svg></span><span class="portfolio-index__name">Mecatria</span><span class="portfolio-index__focus">Robótica industrial</span></a></li>
+            <li><a href="#retivium"><span class="portfolio-index__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-retivium"></use></svg></span><span class="portfolio-index__name">Retivium</span><span class="portfolio-index__focus">Ingeniería de telecomunicaciones</span></a></li>
           </ol>
           <a class="portfolio-index__link" href="assets/pdf/makeAutomatic_Portfolio.pdf" target="_blank" rel="noopener noreferrer" aria-label="Portafolio consolidado de tecnología propia (PDF, nueva pestaña)">
             Portafolio consolidado <span>PDF</span>
@@ -157,7 +165,7 @@
           </div>
           <div class="section-head__aside">
             <p>
-              Siete plataformas con un mismo criterio de ingeniería: observar la operación, conservar evidencia y apoyar decisiones técnicas sobre máquinas, procesos e instalaciones.
+              Ocho plataformas con un mismo criterio de ingeniería: observar la operación, conservar evidencia y apoyar decisiones técnicas sobre máquinas, procesos, instalaciones y redes de comunicación.
             </p>
           </div>
         </div>
@@ -310,7 +318,30 @@
             </a>
           </article>
 
-          <article class="product-card product-card--advisory" id="ingenieria-consultoria" aria-labelledby="product-advisory">
+          <article class="product-card" id="retivium" aria-labelledby="product-retivium">
+            <div class="product-card__meta">
+              <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-retivium"></use></svg></span>
+              <span class="product-card__focus">Ingeniería de telecomunicaciones</span>
+            </div>
+            <h3 id="product-retivium">Retivium</h3>
+            <p class="product-card__tagline">Modelado, simulación y emulación de redes</p>
+            <p class="product-card__desc">
+              Plataforma de ingeniería para el modelado, simulación y emulación de redes de telecomunicaciones mediante métodos matemáticos, físicos y computacionales, con experimentación reproducible y validación computacional independiente.
+            </p>
+            <dl class="cap-list">
+              <div><dt>Redes cableadas e inalámbricas</dt><dd>Topologías Ethernet, IPv4/IPv6, conmutación, enrutamiento, Wi-Fi, tráfico y calidad de servicio.</dd></div>
+              <div><dt>Redes celulares y privadas</dt><dd>Modelado de LTE, LTE-Advanced, 5G SA/NSA, propagación radioeléctrica, movilidad y perfiles IMS, VoLTE y VoNR.</dd></div>
+              <div><dt>Comunicaciones industriales</dt><dd>Modelado de protocolos industriales, seguridad de comunicaciones y evaluación de escenarios de conectividad.</dd></div>
+            </dl>
+            <p class="product-card__value"><span>Valor para la operación</span>Permite evaluar arquitecturas de comunicación, analizar el comportamiento de las redes y comparar alternativas tecnológicas antes de su implementación física, mediante escenarios reproducibles.</p>
+            <a class="product-card__link" href="assets/pdf/Retivium_by_makeAutomatic_comercial.pdf" target="_blank" rel="noopener noreferrer" aria-label="Ficha de producto de Retivium (PDF, nueva pestaña)">
+              Ver ficha de producto <span class="product-card__ext">PDF</span>
+            </a>
+          </article>
+        </div>
+
+        <article class="product-card product-card--advisory" id="ingenieria-consultoria" aria-labelledby="product-advisory">
+          <div class="advisory-panel__head">
             <div class="product-card__meta">
               <span class="product-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use href="#icon-engineering"></use></svg></span>
               <span class="product-card__focus">Servicios de ingeniería</span>
@@ -320,23 +351,25 @@
             <p class="product-card__desc">
               Ofrecemos soluciones especializadas de ingeniería para el análisis, diagnóstico, diseño, simulación y optimización de sistemas y procesos industriales.
             </p>
-            <dl class="cap-list">
-              <div><dt>Automatización y energía</dt><dd>Sistemas de control industrial, eficiencia energética y análisis de sistemas eléctricos.</dd></div>
-              <div><dt>Robótica y diagnóstico</dt><dd>Ingeniería mecatrónica, diagnóstico de maquinaria y evaluación de sistemas robóticos.</dd></div>
-              <div><dt>Simulación y optimización</dt><dd>Modelado computacional, análisis y optimización de sistemas productivos.</dd></div>
-            </dl>
+          </div>
+          <dl class="cap-list advisory-panel__areas">
+            <div><dt>Automatización y energía</dt><dd>Sistemas de control industrial, eficiencia energética y análisis de sistemas eléctricos.</dd></div>
+            <div><dt>Robótica y diagnóstico</dt><dd>Ingeniería mecatrónica, diagnóstico de maquinaria y evaluación de sistemas robóticos.</dd></div>
+            <div><dt>Simulación y optimización</dt><dd>Modelado computacional, análisis y optimización de sistemas productivos.</dd></div>
+          </dl>
+          <div class="advisory-panel__foot">
             <p class="product-card__value"><span>Valor para la operación</span>Identificar oportunidades de mejora, evaluar alternativas tecnológicas y fundamentar decisiones de ingeniería mediante análisis especializados.</p>
             <a class="product-card__link" href="https://wa.me/573025507916" target="_blank" rel="noopener noreferrer" aria-label="Solicitar una consultoría de ingeniería por WhatsApp (nueva pestaña)">
               Solicitar una consultoría
             </a>
-          </article>
-        </div>
+          </div>
+        </article>
 
         <section class="papers-band" aria-labelledby="papers-band-title">
           <div>
             <p class="papers-band__label">Biblioteca técnica</p>
             <h3 id="papers-band-title">White Papers</h3>
-            <p>Fundamentos científicos y tecnológicos de nuestras siete plataformas industriales.</p>
+            <p>Fundamentos científicos y tecnológicos de nuestras ocho plataformas.</p>
           </div>
           <button class="btn btn--primary" type="button" data-papers-open aria-haspopup="dialog" aria-controls="whitepapers-modal">
             Consultar publicaciones (PDF)
@@ -346,8 +379,8 @@
         <div class="portfolio-band">
           <div>
             <p class="portfolio-band__label">Portafolio consolidado</p>
-            <h3>Las siete plataformas de tecnología propia, en un solo documento.</h3>
-            <p>Descargue las fichas comerciales de FactoryTwin, ControlTextile, SmartEnergy, SimEnergy, AudioSense, ControlCore y Mecatria.</p>
+            <h3>Las ocho plataformas de tecnología propia, en un solo documento.</h3>
+            <p>Descargue las fichas comerciales de FactoryTwin, ControlTextile, SmartEnergy, SimEnergy, AudioSense, ControlCore, Mecatria y Retivium.</p>
           </div>
           <a class="btn btn--primary" href="assets/pdf/makeAutomatic_Portfolio.pdf" target="_blank" rel="noopener noreferrer" aria-label="Descargar el portafolio consolidado de tecnología propia (PDF, nueva pestaña)">
             Ver portafolio (PDF)
@@ -485,7 +518,7 @@
       <div>
         <p class="eyebrow">Biblioteca técnica</p>
         <h2 id="papers-modal-title">White Papers</h2>
-        <p class="papers-modal__desc" id="papers-modal-desc">Fundamentos científicos y tecnológicos de nuestras siete plataformas industriales.</p>
+        <p class="papers-modal__desc" id="papers-modal-desc">Fundamentos científicos y tecnológicos de nuestras ocho plataformas.</p>
       </div>
       <button class="papers-modal__close" type="button" data-papers-close aria-label="Cerrar ventana de publicaciones">
         <span aria-hidden="true">&times;</span> Cerrar
@@ -561,6 +594,16 @@
         <div class="papers-item__actions">
           <a class="papers-action papers-action--read" href="assets/pdf/Mecatria_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de Mecatria (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
           <a class="papers-action" href="assets/pdf/Mecatria_WhitePaper_ES.pdf" download="Mecatria_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de Mecatria (PDF)">Descargar</a>
+        </div>
+      </li>
+      <li class="papers-item">
+        <div class="papers-item__info">
+          <span class="papers-item__name">Retivium</span>
+          <span class="papers-item__focus">Ingeniería de telecomunicaciones</span>
+        </div>
+        <div class="papers-item__actions">
+          <a class="papers-action papers-action--read" href="assets/pdf/Retivium_WhitePaper_ES.pdf" target="_blank" rel="noopener noreferrer" aria-label="Leer el White Paper de Retivium (PDF, nueva pestaña)">Leer <span aria-hidden="true">&#8599;</span></a>
+          <a class="papers-action" href="assets/pdf/Retivium_WhitePaper_ES.pdf" download="Retivium_WhitePaper_ES.pdf" aria-label="Descargar el White Paper de Retivium (PDF)">Descargar</a>
         </div>
       </li>
     </ul>
