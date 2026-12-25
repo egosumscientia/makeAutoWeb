@@ -538,19 +538,6 @@
   transform: translate(2px, -2px);
 }
 
-/* Last two cards: independent text flow, bottom-aligned lower blocks */
-#mecatria,
-#retivium {
-  display: flex;
-  flex-direction: column;
-  grid-row: auto;
-}
-
-#mecatria .cap-list,
-#retivium .cap-list {
-  margin-top: auto;
-}
-
 /* Advisory service: full-width horizontal band */
 .product-card--advisory {
   display: grid;
